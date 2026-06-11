@@ -1,7 +1,3 @@
-serial_code = []
-list_vehicle = [f"{'STT':>5} | {'Thông tin phương tiện vận tại':>30} | {'ví dụ':>20}"]
-list_information = [f"{'1':>5} | {'Mã định danh phương tiện':>30} | {input(serial_code):>20}"]
-
 def list_team_car(Identifier):
     pass
 def differen_index(total_km,theoretical_standards,r_fuel):
@@ -23,9 +19,7 @@ while True:
         break
     
     elif user_choice == '1':
-        print(list_vehicle)
-        print(list_information)
-        
+     pass
         
     
         
